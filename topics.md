@@ -175,7 +175,7 @@
 - [akraeva/python-basics-and-applications](https://github.com/akraeva/python-basics-and-applications) - This repository contains my solutions to the exercises from the course Python: Basics and Applications.
 - [akraeva/yandex-handbook-python](https://github.com/akraeva/yandex-handbook-python) - Решения задач: Yandex Хендбук — Основы Python
 - [avito-tech/playbook](https://github.com/avito-tech/playbook) - AvitoTech team playbook
-- [ProductHired/open-product-management](https://github.com/ProductHired/open-product-management) - A curated list of product management advice for technical people.
+- [nick-ivanecky/open-product-management](https://github.com/nick-ivanecky/open-product-management) - A curated list of product management advice for technical people.
 - [scottcolfer/product-management-handbook](https://github.com/scottcolfer/product-management-handbook) - A white label product management handbook for government digital services
 - [espetey/pminterviewquestion](https://github.com/espetey/pminterviewquestion) - A web app to generate a practice Product Manager interview.
 - [alphagov/Product-Managers-Learn-By-Doing](https://github.com/alphagov/Product-Managers-Learn-By-Doing) - Things you should know how to do, to be a successful Product Manager
