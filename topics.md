@@ -22,6 +22,7 @@
 - [learn-to-code](#learn-to-code)
 - [learning](#learning)
 - [markdown](#markdown)
+- [marketing](#marketing)
 - [obsidian](#obsidian)
 - [obsidian-md](#obsidian-md)
 - [open-source](#open-source)
@@ -152,6 +153,10 @@
 ## markdown 
 
 - [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) - Community plugins list, theme list, and releases of Obsidian.
+
+## marketing 
+
+- [ronakganatra/awesome-developer-marketing](https://github.com/ronakganatra/awesome-developer-marketing) - A living document of hand-picked resources for marketers working on dev-centric products.
 
 ## obsidian 
 
