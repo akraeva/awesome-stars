@@ -103,7 +103,7 @@
 
 - [OpenSourceUniversity/platform](https://github.com/OpenSourceUniversity/platform) - Archived 2017-2020 OS.University platform. The project continues at opensourceuni.org (Open Source Diplomas).
 - [kalvilabs/kalvi](https://github.com/kalvilabs/kalvi) - 📚🏫🚀 Open Source Infrastructure for Online Education. Easily launch educational platforms, craft online courses, sell mock tests, handle live classes, and foster communities - all without building from
-- [studentinsights/studentinsights](https://github.com/studentinsights/studentinsights) - We work within school communities to make open, secure, student-centered data systems.  Say hello@studentinsights.org!
+- [studentinsights/studentinsights](https://github.com/studentinsights/studentinsights) - [ARCHIVED] We work within school communities to make open, secure, student-centered data systems.
 - [elmsln/elmsln](https://github.com/elmsln/elmsln) - ELMS - create and sustain innovation in education. Dream with us!
 - [edrys-org/edrys](https://github.com/edrys-org/edrys) - Edrys is an open and modular remote teaching platform (and the first live LMS)
 - [classroomio/classroomio](https://github.com/classroomio/classroomio) - AI-native Customer Education Platform that helps companies teach, train and certify customers and partners.
